@@ -1,14 +1,17 @@
 {
   "name": "todo-list",
-  "homepage": "https://Nicholas.github.io/TaskFlow",
+  "homepage": "https://github.com/Nicholas-Nak/Todo-List#readme",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
     "start": "webpack serve --open",
-  "build": "webpack --mode production",
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
+    "serve": "webpack serve",
+    "build": "webpack --mode production",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "repository": {
     "type": "git",
@@ -20,9 +23,9 @@
   "bugs": {
     "url": "https://github.com/Nicholas-Nak/Todo-List/issues"
   },
-  "homepage": "https://github.com/Nicholas-Nak/Todo-List#readme",
   "devDependencies": {
     "css-loader": "^7.1.4",
+    "cypress": "^16.4.0",
     "gh-pages": "^6.3.0",
     "html-loader": "^5.1.0",
     "html-webpack-plugin": "^5.6.8",
